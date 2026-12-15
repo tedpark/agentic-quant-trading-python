@@ -35,7 +35,7 @@ This repo is one piece of a larger public artifact trail:
 - QR-DQN model card: https://huggingface.co/tedpark/stat-pair-qrdqn-v1
 - QR-DQN release post: https://www.linkedin.com/feed/update/urn:li:share:7467475769485598720
 - Medium notes: https://medium.com/@itstedpark
-- English book: https://4273091654334.gumroad.com/l/stock-trading-ai-en
+- English book (Packt): https://www.packtpub.com/en-kr/product/ai-quant-trading-with-python-9781809311672
 
 The intent is simple: code examples, model cards, technical writing, and LinkedIn activity should all support the same production ML story.
 
@@ -144,9 +144,8 @@ Private:
 - Hugging Face QR-DQN model: https://huggingface.co/tedpark/stat-pair-qrdqn-v1
 - LinkedIn QR-DQN model post: https://www.linkedin.com/feed/update/urn:li:share:7467475769485598720
 - Medium: https://medium.com/@itstedpark
-- Agentic Quant Trading with Python (EN): https://4273091654334.gumroad.com/l/stock-trading-ai-en
+- AI Quant Trading with Python (Packt, English): https://www.packtpub.com/en-kr/product/ai-quant-trading-with-python-9781809311672
 - Agentic Quant Trading with Python (KO): https://4273091654334.gumroad.com/l/stock-trading-ai-ko
-- Agentic Quant Trading with Python (JA): https://4273091654334.gumroad.com/l/stock-trading-ai-ja
 - Books page: https://tedpark.github.io/books
 
 ## Roadmap
